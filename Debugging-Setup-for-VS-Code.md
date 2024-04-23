@@ -6,7 +6,7 @@ For debugging VS Code, I recommend the following configuration:
       "name": "Next.js: debug server-side",
       "type": "node-terminal",
       "request": "launch",
-      "command": "nvs use && npm run dev"
+      "command": "npm run dev"
     },
     {
       "name": "Next.js: debug client-side",
@@ -29,4 +29,4 @@ For debugging VS Code, I recommend the following configuration:
 }
 ```
 
-Note that NVS is needed to select always the proper version. The proper node version is defined in the **.node-version** file.
+Make sure that you use the correct node version. The proper node version is defined in the **.node-version** file.
